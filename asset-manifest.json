@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/folder-architect/static/css/main.e6c13ad2.css",
+    "main.js": "/folder-architect/static/js/main.591e8403.js",
+    "static/js/453.5d6af798.chunk.js": "/folder-architect/static/js/453.5d6af798.chunk.js",
+    "index.html": "/folder-architect/index.html",
+    "main.e6c13ad2.css.map": "/folder-architect/static/css/main.e6c13ad2.css.map",
+    "main.591e8403.js.map": "/folder-architect/static/js/main.591e8403.js.map",
+    "453.5d6af798.chunk.js.map": "/folder-architect/static/js/453.5d6af798.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.591e8403.js"
+  ]
+}
